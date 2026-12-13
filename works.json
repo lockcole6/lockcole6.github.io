@@ -49,6 +49,23 @@
     "imageAlt": "100m SPRINTで4人の選手がスタートラインに並ぶレース画面"
   },
   {
+    "id": "chijou-niwa-modorenai-dakede",
+    "category": "manga",
+    "title": "地上には戻れないだけで",
+    "publishedEpisodes": 1,
+    "status": "ongoing",
+    "description": "人をどこへでも運べるのに、自分の行き先だけがない。",
+    "tags": [
+      "ドラマ",
+      "第1話公開中"
+    ],
+    "url": "https://lockcole6.github.io/chijou-niwa-modorenai-dakede/",
+    "image": "assets/chijou-niwa-modorenai-dakede.webp",
+    "imageAlt": "漫画「地上には戻れないだけで」の表紙。夜の街を走るタクシー。",
+    "art": "cover",
+    "action": "漫画を読む"
+  },
+  {
     "id": "kaketara-okiru",
     "category": "manga",
     "title": "賭けたら起きる。",

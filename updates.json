@@ -1,19 +1,25 @@
 [
   {
+    "date": "2026-12-13",
+    "category": "漫画",
+    "text": "「地上には戻れないだけで」第1話「どちらまで？」を公開しました。",
+    "url": "https://lockcole6.github.io/chijou-niwa-modorenai-dakede/episodes/01/"
+  },
+  {
     "date": "2026-11-14",
     "category": "漫画",
     "text": "「賭けたら起きる。」第2話「眠らない男」を公開しました。",
     "url": "https://lockcole6.github.io/kaketara-okiru/episodes/02/index.html"
   },
   {
-    "date": "2026-10-18",
-    "category": "サイト",
-    "text": "サイトを公開しました。"
-  },
-  {
     "date": "2026-11-13",
     "category": "漫画",
     "text": "「まだ、速くなれる。」第8話「追い風のあと」を公開しました。",
     "url": "https://lockcole6.github.io/mada-hayaku-nareru/episodes/08/index.html"
+  },
+  {
+    "date": "2026-10-18",
+    "category": "サイト",
+    "text": "サイトを公開しました。"
   }
 ]

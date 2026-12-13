@@ -12,6 +12,7 @@
 | ゲーム | もふもふ蹴球団 | https://lockcole6.github.io/Mofumofu_Shukyudan/ |
 | ゲーム | 100m SPRINT | https://lockcole6.github.io/sprint100m/ |
 | 漫画 | 賭けたら起きる。 | https://lockcole6.github.io/kaketara-okiru/ |
+| 漫画 | 地上には戻れないだけで | https://lockcole6.github.io/chijou-niwa-modorenai-dakede/ |
 | 漫画 | まだ、速くなれる。 | https://lockcole6.github.io/mada-hayaku-nareru/ |
 | 漫画 | 退屈のオッズ | https://lockcole6.github.io/taikutsu-no-odds/ |
 | アプリ | スプリント記録 | https://sprint-record.vercel.app/ |
