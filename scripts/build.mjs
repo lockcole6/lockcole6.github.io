@@ -107,6 +107,9 @@ const html = [
   history,
   '  </main>',
   '  <footer class="site-footer container"><span>LOCKCOLE WORKS</span><a href="https://github.com/lockcole6/lockcole6.github.io">GitHub <span aria-hidden="true">↗</span></a></footer>',
+  '  <!-- Cloudflare Web Analytics -->',
+  '  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"510a1dbff88e461e95068f3623b670a3"}\'></script>',
+  '  <!-- End Cloudflare Web Analytics -->',
   '</body>',
   '</html>',
   ''
