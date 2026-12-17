@@ -32,6 +32,10 @@ for (const work of works) {
     throw new Error('Invalid image position: ' + work.id);
   }
   await access(resolve(root, work.image));
+  if (work.pv) {
+    if (work.category !== 'games' || !/^assets\/[a-z0-9-]+\.mp4$/.test(work.pv)) throw new Error('Invalid PV: ' + work.id);
+    await access(resolve(root, work.pv));
+  }
 }
 if (!Array.isArray(updates)) throw new Error('Updates must be an array');
 for (const update of updates) {
@@ -54,6 +58,7 @@ function row(work, eager) {
     '    <div class="work-info"><h3>' + escape(work.title) + '</h3><p>' + escape(work.description) + '</p><p class="work-details" id="' + work.id + '-details">' + details.map(escape).join('<span class="detail-divider" aria-hidden="true"> / </span><span class="sr-only">、</span>') + '</p></div>',
     '    ' + arrow,
     '  </a>',
+    ...(work.pv ? ['  <a class="pv-link" href="' + escape(work.pv) + '" aria-label="' + escape(work.title) + '：PVを見る">▶ PVを見る</a>'] : []),
     '</li>'
   ].join('\n');
 }
@@ -94,7 +99,7 @@ const html = [
   '  <meta property="og:url" content="https://lockcole6.github.io/">',
   '  <meta property="og:image" content="https://lockcole6.github.io/assets/mofumofu-game.webp">',
   '  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">',
-  '  <link rel="stylesheet" href="styles.css?v=6">',
+  '  <link rel="stylesheet" href="styles.css?v=7">',
   '</head>',
   '<body id="top">',
   '  <a class="skip-link" href="#works">作品一覧へスキップ</a>',
