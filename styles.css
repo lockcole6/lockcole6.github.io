@@ -55,6 +55,7 @@ main { padding-block: 34px 42px; }
 .update-item { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 22px; padding-block: 16px; }
 .update-item + .update-item { border-top: 1px solid var(--line); }
 .update-item time { padding-top: 2px; font: 12px/1.8 Arial, sans-serif; color: var(--muted); }
+.update-entries { display: grid; gap: 12px; }
 .update-category { font-size: 10px; color: var(--accent); }
 .update-item p { margin: 5px 0 0; font-size: 12px; line-height: 1.9; overflow-wrap: anywhere; }
 .update-item a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }

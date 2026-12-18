@@ -70,13 +70,20 @@ const sections = categories.map(category => [
   '  <ul class="work-list">' + works.filter(work => work.category === category.id).map(work => row(work, work === firstWork)).join('\n') + '</ul>',
   '</section>'
 ].join('\n')).join('\n');
+const updatesByDate = new Map();
+for (const update of updates) {
+  if (!updatesByDate.has(update.date)) updatesByDate.set(update.date, []);
+  updatesByDate.get(update.date).push(update);
+}
 const history = [
   '<section class="updates-section" id="updates" aria-labelledby="updates-title">',
   '  <h2 id="updates-title">更新履歴</h2>',
-  '  <ul class="updates-list">' + updates.map(update => [
+  '  <ul class="updates-list">' + [...updatesByDate].map(([date, entries]) => [
     '<li class="update-item">',
-    '  <time datetime="' + update.date + '">' + update.date.replaceAll('-', '.') + '</time>',
-    '  <div><span class="update-category">' + escape(update.category) + '</span><p>' + (update.url ? '<a href="' + escape(update.url) + '">' + escape(update.text) + '</a>' : escape(update.text)) + '</p></div>',
+    '  <time datetime="' + date + '">' + date.replaceAll('-', '.') + '</time>',
+    '  <div class="update-entries">' + entries.map(update =>
+      '<div><span class="update-category">' + escape(update.category) + '</span><p>' + (update.url ? '<a href="' + escape(update.url) + '">' + escape(update.text) + '</a>' : escape(update.text)) + '</p></div>'
+    ).join('\n') + '</div>',
     '</li>'
   ].join('\n')).join('\n') + '</ul>',
   '</section>'
@@ -99,7 +106,7 @@ const html = [
   '  <meta property="og:url" content="https://lockcole6.github.io/">',
   '  <meta property="og:image" content="https://lockcole6.github.io/assets/mofumofu-game.webp">',
   '  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">',
-  '  <link rel="stylesheet" href="styles.css?v=7">',
+  '  <link rel="stylesheet" href="styles.css?v=8">',
   '</head>',
   '<body id="top">',
   '  <a class="skip-link" href="#works">作品一覧へスキップ</a>',
